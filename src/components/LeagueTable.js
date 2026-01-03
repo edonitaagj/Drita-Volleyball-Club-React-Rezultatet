@@ -5,7 +5,7 @@ const LeagueTable = () => {
   const [searchTerm, setSearchTerm] = useState('');
   
   const tableData = [
-    { position: 1, team: 'KV DRITA', logo: '../images/logo-drita.png', matches: 12, wins: 11, losses: 1, points: 32, isFavorite: true },
+    { position: 1, team: 'KV DRITA', logo: '../images/Logo.png', matches: 12, wins: 11, losses: 1, points: 32, isFavorite: true },
     { position: 2, team: 'KV SKËNDERBEU', logo: '../images/skenderbeu-logo.png', matches: 12, wins: 9, losses: 3, points: 26 },
     { position: 3, team: 'KV PEJA', logo: '../images/peja-logo.webp', matches: 12, wins: 8, losses: 4, points: 23 },
     { position: 4, team: 'KV PRISHTINA', logo: '../images/prishtina-logo.png', matches: 12, wins: 7, losses: 5, points: 20 },
